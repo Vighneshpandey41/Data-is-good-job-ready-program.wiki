@@ -1,6 +1,6 @@
 The field of data science is rapidly growing, with businesses and organizations of all sizes seeking to leverage the power of data to gain insights and make informed decisions. However, the traditional educational models for data science often require a significant investment of time and money, leaving many aspiring professionals without the means to pursue their dream careers. That's where Dataisgood's Pathbreaking Job-Ready Program comes in – offering a comprehensive and accessible data science education to everyone.
 
-Dataisgood's program is designed to provide a practical and hands-on education in data science, using industry-standard tools and techniques. The program covers key areas such as statistical analysis, machine learning, data visualization, and more, using popular programming languages like Python and R.
+Dataisgood  program is designed to provide a practical and hands-on education in data science, using industry-standard tools and techniques. The program covers key areas such as statistical analysis, machine learning, data visualization, and more, using popular programming languages like Python and R.
 
 One of the unique features of the program is its focus on job readiness. Dataisgood's program is designed to prepare students for a career in data science, with a job-guarantee for those who successfully complete the program. This provides students with the confidence and motivation they need to pursue their dreams in the field of data science.
 
