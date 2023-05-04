@@ -8,7 +8,7 @@ Another strength of Dataisgood's program is its accessibility. The program is op
 
 Dataisgood's Pathbreaking Job-Ready Program also provides dedicated career support, with a team of experienced career coaches to guide students through the job search process. Students receive assistance with interview preparation, resume building, and networking, to help them land their dream job in the data science field.
 
-Overall, Dataisgood's Pathbreaking Job-Ready Program is an innovative and accessible approach to data science education, providing a comprehensive curriculum and job-guarantee to anyone who wants to pursue a career in this exciting field. By offering practical, hands-on training and dedicated career support, this program is helping to make data science education accessible to all, and opening up new opportunities for professionals of all backgrounds . To read more dataisgood review https://dataisgood.com/data-science/ 
+Overall, Dataisgood's Pathbreaking Job-Ready Program is an innovative and accessible approach to data science education, providing a comprehensive curriculum and job-guarantee to anyone who wants to pursue a career in this exciting field. By offering practical, hands-on training and dedicated career support, this program is helping to make data science education accessible to all, and opening up new opportunities for professionals of all backgrounds . With dataisgood , you're on right path  https://dataisgood.com/data-science/ 
 
 
 
